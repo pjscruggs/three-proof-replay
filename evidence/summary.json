@@ -1,0 +1,152 @@
+{
+  "R_projects": [
+    "project-01",
+    "project-02",
+    "project-04",
+    "project-05",
+    "project-09"
+  ],
+  "coverage": {
+    "content": 466,
+    "declaration": 1,
+    "imports_only": 1,
+    "neighbors": 13
+  },
+  "imports": {
+    "common_lists": 139,
+    "common_ordered": {
+      "D": 16,
+      "E": 36,
+      "N": 36,
+      "S": 138
+    },
+    "eligible": 296,
+    "embedded_same_edges": 5626,
+    "embedded_same_relative_lists": 477,
+    "identical_unsorted": 1,
+    "indirect_routes": 56,
+    "lost_order": 0,
+    "newly_ordered": 242,
+    "ordered_after": 281,
+    "ordered_before": 39,
+    "sorted_prefix": 14
+  },
+  "layout": {
+    "blocks": 5689,
+    "code_test": {
+      "candidates": 4667,
+      "predictions": 1393,
+      "readable": 98,
+      "support": {
+        "S": 1393
+      }
+    },
+    "common_blocks": 5522,
+    "common_identical_tokens_to_N": {
+      "D": 0,
+      "E": 5399,
+      "N": 5522,
+      "S": 945
+    },
+    "common_maximum": {
+      "D": 133,
+      "E": 208,
+      "N": 208,
+      "S": 100
+    },
+    "common_over_100": {
+      "D": 147,
+      "E": 5107,
+      "N": 5072,
+      "S": 0
+    },
+    "hstar_in_E": {
+      "hMaxContact": 75,
+      "hMaxContactCover": 94,
+      "hcover": 28
+    },
+    "identical_gaps": 5685,
+    "lines": 76554,
+    "over_100_after": 119,
+    "over_100_before": 5834,
+    "over_100_with_prefix": 119
+  },
+  "modules": {
+    "D": 498,
+    "E": 479,
+    "N": 477,
+    "S": 481
+  },
+  "overlap": {
+    "GRH_Arithmetic": {
+      "line_equivalents": 1028.198905,
+      "pieces": 301,
+      "tokens": 16385,
+      "with_resolution_path": 0.0
+    },
+    "GRH_Resolution": {
+      "line_equivalents": 2060.087316,
+      "pieces": 574,
+      "tokens": 27809,
+      "with_resolution_path": 319.247271
+    },
+    "Resolution_Arithmetic": {
+      "line_equivalents": 9030.998143,
+      "pieces": 766,
+      "tokens": 105815,
+      "with_resolution_path": 8468.597513
+    },
+    "all_three": {
+      "line_equivalents": 119146.188782,
+      "pieces": 6539,
+      "tokens": 1442053,
+      "with_resolution_path": 119013.805512
+    },
+    "copies_excluded": 94
+  },
+  "releases": {
+    "A": {
+      "distinct_bodies": 38408,
+      "lines": 4534001,
+      "nonblank": 4097757,
+      "paths": 38409
+    },
+    "D": {
+      "distinct_bodies": 39600,
+      "lines": 14588931,
+      "nonblank": 13176756,
+      "paths": 100481
+    },
+    "N": {
+      "distinct_bodies": 175173,
+      "lines": 17374215,
+      "nonblank": 15531759,
+      "paths": 175187
+    }
+  },
+  "spacing": {
+    "N_errors_on_disagreements": {
+      "unneeded": 31,
+      "wrong_position": 67
+    },
+    "candidate_lines": 379,
+    "correct_S": 376,
+    "correct_S_with_gap": 123,
+    "disagreements_NE": 0,
+    "disagreements_NS": 98,
+    "disagreements_matching_S": 98,
+    "modules": 14,
+    "openers": 32,
+    "scored_S": 376,
+    "scored_all": 353
+  },
+  "theorem": {
+    "module_changes": 39,
+    "weak_theorem_changes": {
+      "WeakResolutionOfSingularitiesCharZero": "w492660",
+      "strongResolutionOfSingularitiesCharZeroRelDim_holds": "w649273",
+      "topMap": "v387898",
+      "weakResolutionOfSingularitiesCharZero_holds": "w455752"
+    }
+  }
+}
