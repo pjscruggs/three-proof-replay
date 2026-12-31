@@ -8,7 +8,7 @@ from zipfile import ZipFile, ZipInfo
 from archives import ROOT, console, diagnostic, digest
 
 FILES = """
-.gitattributes .gitignore README.md FINDINGS.md METHODS.md inputs.json scan.cpp
+.gitattributes .gitignore README.md FINDINGS.md METHODS.md THIRD_PARTY_NOTICES.txt inputs.json scan.cpp
 archives.py bundle.py capture.py coverage_check.py declarations.py examples.py
 export_selection.py matching.py orders.py overlap.py passages.py reproduce.py
 review.py show.py sources.py spacing.py test_replay.py verify.py
